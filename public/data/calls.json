@@ -1,0 +1,2792 @@
+[
+  {
+    "id": "c_10204",
+    "agent": "Olivia Taylor",
+    "duration": 312,
+    "timestamp": "2026-08-12T18:28:25.167Z",
+    "outcome": "callback",
+    "sentiment": -0.08,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10179",
+    "agent": "Michael Chang",
+    "duration": 45,
+    "timestamp": "2026-08-12T12:21:34.143Z",
+    "outcome": "no_answer",
+    "sentiment": 0.04,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10261",
+    "agent": "David Chen",
+    "duration": 22,
+    "timestamp": "2026-08-11T22:49:28.744Z",
+    "outcome": "no_answer",
+    "sentiment": 0.08,
+    "transcript": "Agent: Hello, this is David from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10140",
+    "agent": "David Chen",
+    "duration": 321,
+    "timestamp": "2026-08-11T06:24:26.416Z",
+    "outcome": "qualified",
+    "sentiment": 0.97,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10019",
+    "agent": "Olivia Taylor",
+    "duration": 75,
+    "timestamp": "2026-08-11T00:38:08.225Z",
+    "outcome": "qualified",
+    "sentiment": 0.83,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10065",
+    "agent": "Michael Chang",
+    "duration": 547,
+    "timestamp": "2026-08-10T13:16:52.944Z",
+    "outcome": "qualified",
+    "sentiment": 0.55,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10009",
+    "agent": "Marcus Vance",
+    "duration": 573,
+    "timestamp": "2026-08-10T13:11:18.367Z",
+    "outcome": "qualified",
+    "sentiment": 0.93,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10056",
+    "agent": "Michael Chang",
+    "duration": 548,
+    "timestamp": "2026-08-10T12:47:05.025Z",
+    "outcome": "qualified",
+    "sentiment": 0.63,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10148",
+    "agent": "Elena Rostova",
+    "duration": 42,
+    "timestamp": "2026-08-10T09:00:58.729Z",
+    "outcome": "no_answer",
+    "sentiment": 0.16,
+    "transcript": "Agent: Hello, this is Elena from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10154",
+    "agent": "Michael Chang",
+    "duration": 503,
+    "timestamp": "2026-08-10T03:05:47.236Z",
+    "outcome": "callback",
+    "sentiment": -0.66,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10020",
+    "agent": "Sarah Jenkins",
+    "duration": 461,
+    "timestamp": "2026-08-10T02:46:49.229Z",
+    "outcome": "qualified",
+    "sentiment": 0.95,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10081",
+    "agent": "Michael Chang",
+    "duration": 26,
+    "timestamp": "2026-08-10T01:56:22.259Z",
+    "outcome": "no_answer",
+    "sentiment": -0.08,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10085",
+    "agent": "Alex Rivera",
+    "duration": 440,
+    "timestamp": "2026-08-09T22:06:47.298Z",
+    "outcome": "qualified",
+    "sentiment": 0.85,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10105",
+    "agent": "Alex Rivera",
+    "duration": 911,
+    "timestamp": "2026-08-09T20:36:00.827Z",
+    "outcome": "callback",
+    "sentiment": 0.2,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10015",
+    "agent": "Marcus Vance",
+    "duration": 880,
+    "timestamp": "2026-08-09T17:07:44.632Z",
+    "outcome": "callback",
+    "sentiment": 0.17,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10224",
+    "agent": "Elena Rostova",
+    "duration": 674,
+    "timestamp": "2026-08-09T09:50:45.803Z",
+    "outcome": "callback",
+    "sentiment": -0.03,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10141",
+    "agent": "Elena Rostova",
+    "duration": 760,
+    "timestamp": "2026-08-09T07:53:33.479Z",
+    "outcome": "qualified",
+    "sentiment": 0.4,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10302",
+    "agent": "Sarah Jenkins",
+    "duration": 305,
+    "timestamp": "2026-08-09T02:42:37.834Z",
+    "outcome": "callback",
+    "sentiment": 0.49,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10078",
+    "agent": "Marcus Vance",
+    "duration": 125,
+    "timestamp": "2026-08-08T22:08:52.283Z",
+    "outcome": "qualified",
+    "sentiment": 0.44,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10159",
+    "agent": "Alex Rivera",
+    "duration": 239,
+    "timestamp": "2026-08-08T19:33:59.519Z",
+    "outcome": "rejected",
+    "sentiment": -0.65,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10288",
+    "agent": "Sarah Jenkins",
+    "duration": 42,
+    "timestamp": "2026-08-08T17:22:10.839Z",
+    "outcome": "no_answer",
+    "sentiment": 0.14,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10001",
+    "agent": "Marcus Vance",
+    "duration": 596,
+    "timestamp": "2026-08-08T13:06:05.124Z",
+    "outcome": "callback",
+    "sentiment": -0.1,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10192",
+    "agent": "Sarah Jenkins",
+    "duration": 36,
+    "timestamp": "2026-08-08T06:51:19.826Z",
+    "outcome": "no_answer",
+    "sentiment": 0.18,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10030",
+    "agent": "Elena Rostova",
+    "duration": 36,
+    "timestamp": "2026-08-08T04:00:45.525Z",
+    "outcome": "no_answer",
+    "sentiment": 0,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10133",
+    "agent": "Sarah Jenkins",
+    "duration": 32,
+    "timestamp": "2026-08-08T02:01:35.472Z",
+    "outcome": "no_answer",
+    "sentiment": -0.04,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10101",
+    "agent": "Priya Nair",
+    "duration": 881,
+    "timestamp": "2026-08-07T09:35:37.373Z",
+    "outcome": "rejected",
+    "sentiment": -0.11,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10069",
+    "agent": "Elena Rostova",
+    "duration": 419,
+    "timestamp": "2026-08-07T06:02:31.193Z",
+    "outcome": "rejected",
+    "sentiment": -0.15,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10281",
+    "agent": "Alex Rivera",
+    "duration": 24,
+    "timestamp": "2026-08-06T17:01:42.272Z",
+    "outcome": "no_answer",
+    "sentiment": 0.05,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10050",
+    "agent": "Elena Rostova",
+    "duration": 509,
+    "timestamp": "2026-08-06T12:30:01.138Z",
+    "outcome": "qualified",
+    "sentiment": 0.55,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10303",
+    "agent": "David Chen",
+    "duration": 717,
+    "timestamp": "2026-08-05T12:27:31.370Z",
+    "outcome": "qualified",
+    "sentiment": 0.59,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10180",
+    "agent": "Elena Rostova",
+    "duration": 24,
+    "timestamp": "2026-08-05T08:00:12.696Z",
+    "outcome": "no_answer",
+    "sentiment": 0.18,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10211",
+    "agent": "Marcus Vance",
+    "duration": 17,
+    "timestamp": "2026-08-04T15:03:42.532Z",
+    "outcome": "no_answer",
+    "sentiment": -0.1,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10256",
+    "agent": "Marcus Vance",
+    "duration": 326,
+    "timestamp": "2026-08-03T23:59:24.632Z",
+    "outcome": "qualified",
+    "sentiment": 0.42,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10005",
+    "agent": "Sarah Jenkins",
+    "duration": 36,
+    "timestamp": "2026-08-03T19:51:47.250Z",
+    "outcome": "no_answer",
+    "sentiment": 0.12,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10088",
+    "agent": "David Chen",
+    "duration": 27,
+    "timestamp": "2026-08-03T13:54:52.606Z",
+    "outcome": "no_answer",
+    "sentiment": 0.06,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10115",
+    "agent": "Alex Rivera",
+    "duration": 333,
+    "timestamp": "2026-08-03T05:53:20.010Z",
+    "outcome": "callback",
+    "sentiment": -0.11,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10075",
+    "agent": "Marcus Vance",
+    "duration": 45,
+    "timestamp": "2026-08-03T00:21:36.017Z",
+    "outcome": "no_answer",
+    "sentiment": 0.17,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10146",
+    "agent": "Michael Chang",
+    "duration": 729,
+    "timestamp": "2026-08-02T23:55:10.591Z",
+    "outcome": "qualified",
+    "sentiment": 0.92,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10063",
+    "agent": "Priya Nair",
+    "duration": 914,
+    "timestamp": "2026-08-02T23:45:34.900Z",
+    "outcome": "rejected",
+    "sentiment": -0.52,
+    "transcript": "Agent: Hello, this is Priya from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10309",
+    "agent": "Priya Nair",
+    "duration": 519,
+    "timestamp": "2026-08-02T23:05:24.824Z",
+    "outcome": "qualified",
+    "sentiment": 0.51,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10277",
+    "agent": "Marcus Vance",
+    "duration": 527,
+    "timestamp": "2026-08-02T20:40:37.330Z",
+    "outcome": "rejected",
+    "sentiment": -0.47,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10163",
+    "agent": "Alex Rivera",
+    "duration": 83,
+    "timestamp": "2026-08-02T19:36:21.475Z",
+    "outcome": "callback",
+    "sentiment": -0.65,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10252",
+    "agent": "Michael Chang",
+    "duration": 644,
+    "timestamp": "2026-08-02T14:33:52.760Z",
+    "outcome": "callback",
+    "sentiment": 0.75,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10041",
+    "agent": "Olivia Taylor",
+    "duration": 41,
+    "timestamp": "2026-08-02T09:51:22.888Z",
+    "outcome": "no_answer",
+    "sentiment": -0.02,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10038",
+    "agent": "Alex Rivera",
+    "duration": 451,
+    "timestamp": "2026-08-01T16:20:45.920Z",
+    "outcome": "rejected",
+    "sentiment": -0.19,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10273",
+    "agent": "Priya Nair",
+    "duration": 13,
+    "timestamp": "2026-08-01T11:17:06.747Z",
+    "outcome": "no_answer",
+    "sentiment": 0.1,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10191",
+    "agent": "Alex Rivera",
+    "duration": 42,
+    "timestamp": "2026-08-01T10:51:48.099Z",
+    "outcome": "no_answer",
+    "sentiment": 0.18,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10291",
+    "agent": "Alex Rivera",
+    "duration": 22,
+    "timestamp": "2026-08-01T03:52:12.060Z",
+    "outcome": "no_answer",
+    "sentiment": -0.07,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10070",
+    "agent": "Olivia Taylor",
+    "duration": 128,
+    "timestamp": "2026-07-31T23:36:41.274Z",
+    "outcome": "rejected",
+    "sentiment": -0.61,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10124",
+    "agent": "Sarah Jenkins",
+    "duration": 360,
+    "timestamp": "2026-07-31T17:47:20.364Z",
+    "outcome": "rejected",
+    "sentiment": -0.77,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10108",
+    "agent": "Michael Chang",
+    "duration": 30,
+    "timestamp": "2026-07-31T17:37:09.618Z",
+    "outcome": "no_answer",
+    "sentiment": 0.02,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10187",
+    "agent": "David Chen",
+    "duration": 26,
+    "timestamp": "2026-07-31T14:12:16.467Z",
+    "outcome": "no_answer",
+    "sentiment": -0.05,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10298",
+    "agent": "David Chen",
+    "duration": 38,
+    "timestamp": "2026-07-31T12:40:23.016Z",
+    "outcome": "callback",
+    "sentiment": -0.46,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10213",
+    "agent": "Priya Nair",
+    "duration": 61,
+    "timestamp": "2026-07-31T00:41:58.065Z",
+    "outcome": "callback",
+    "sentiment": 0.33,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10262",
+    "agent": "Sarah Jenkins",
+    "duration": 31,
+    "timestamp": "2026-07-30T22:05:28.623Z",
+    "outcome": "no_answer",
+    "sentiment": -0.02,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10296",
+    "agent": "David Chen",
+    "duration": 830,
+    "timestamp": "2026-07-30T10:18:11.105Z",
+    "outcome": "qualified",
+    "sentiment": 0.56,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10164",
+    "agent": "Olivia Taylor",
+    "duration": 22,
+    "timestamp": "2026-07-30T07:23:53.178Z",
+    "outcome": "no_answer",
+    "sentiment": -0.07,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10027",
+    "agent": "Elena Rostova",
+    "duration": 459,
+    "timestamp": "2026-07-29T14:38:27.123Z",
+    "outcome": "rejected",
+    "sentiment": -0.45,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10092",
+    "agent": "Sarah Jenkins",
+    "duration": 27,
+    "timestamp": "2026-07-29T10:39:18.306Z",
+    "outcome": "no_answer",
+    "sentiment": 0.07,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10071",
+    "agent": "Olivia Taylor",
+    "duration": 687,
+    "timestamp": "2026-07-29T09:16:35.610Z",
+    "outcome": "callback",
+    "sentiment": -0.28,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10151",
+    "agent": "Elena Rostova",
+    "duration": 440,
+    "timestamp": "2026-07-29T07:34:24.267Z",
+    "outcome": "callback",
+    "sentiment": 0.89,
+    "transcript": "Agent: Hello, this is Elena from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10236",
+    "agent": "David Chen",
+    "duration": 50,
+    "timestamp": "2026-07-28T23:02:37.668Z",
+    "outcome": "qualified",
+    "sentiment": 0.67,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10149",
+    "agent": "David Chen",
+    "duration": 933,
+    "timestamp": "2026-07-28T22:05:33.127Z",
+    "outcome": "callback",
+    "sentiment": 0.84,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10083",
+    "agent": "Alex Rivera",
+    "duration": 13,
+    "timestamp": "2026-07-28T14:25:56.888Z",
+    "outcome": "no_answer",
+    "sentiment": -0.07,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10047",
+    "agent": "David Chen",
+    "duration": 28,
+    "timestamp": "2026-07-28T02:57:11.223Z",
+    "outcome": "no_answer",
+    "sentiment": 0.12,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10286",
+    "agent": "Marcus Vance",
+    "duration": 354,
+    "timestamp": "2026-07-28T02:22:17.601Z",
+    "outcome": "qualified",
+    "sentiment": 0.54,
+    "transcript": "Agent: Hello, this is Marcus from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10018",
+    "agent": "Alex Rivera",
+    "duration": 40,
+    "timestamp": "2026-07-27T10:10:56.244Z",
+    "outcome": "no_answer",
+    "sentiment": 0.01,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10104",
+    "agent": "Olivia Taylor",
+    "duration": 24,
+    "timestamp": "2026-07-27T06:39:49.686Z",
+    "outcome": "no_answer",
+    "sentiment": -0.08,
+    "transcript": "Agent: Hello, this is Olivia from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10125",
+    "agent": "Elena Rostova",
+    "duration": 904,
+    "timestamp": "2026-07-27T01:13:25.353Z",
+    "outcome": "qualified",
+    "sentiment": 0.8,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10064",
+    "agent": "Michael Chang",
+    "duration": 591,
+    "timestamp": "2026-07-27T00:30:30.695Z",
+    "outcome": "callback",
+    "sentiment": -0.33,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10305",
+    "agent": "Michael Chang",
+    "duration": 559,
+    "timestamp": "2026-07-26T21:03:41.909Z",
+    "outcome": "callback",
+    "sentiment": -0.33,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10182",
+    "agent": "Elena Rostova",
+    "duration": 414,
+    "timestamp": "2026-07-25T15:34:59.828Z",
+    "outcome": "qualified",
+    "sentiment": 0.9,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10284",
+    "agent": "Alex Rivera",
+    "duration": 222,
+    "timestamp": "2026-07-25T05:34:39.958Z",
+    "outcome": "rejected",
+    "sentiment": -0.13,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10014",
+    "agent": "Priya Nair",
+    "duration": 485,
+    "timestamp": "2026-07-25T00:28:31.033Z",
+    "outcome": "qualified",
+    "sentiment": 0.91,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10170",
+    "agent": "Alex Rivera",
+    "duration": 901,
+    "timestamp": "2026-07-24T20:53:31.815Z",
+    "outcome": "callback",
+    "sentiment": -0.08,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10186",
+    "agent": "Michael Chang",
+    "duration": 205,
+    "timestamp": "2026-07-24T19:27:27.318Z",
+    "outcome": "callback",
+    "sentiment": 0,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10066",
+    "agent": "Marcus Vance",
+    "duration": 374,
+    "timestamp": "2026-07-24T10:57:42.235Z",
+    "outcome": "rejected",
+    "sentiment": -0.38,
+    "transcript": "Agent: Hello, this is Marcus from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10098",
+    "agent": "Marcus Vance",
+    "duration": 83,
+    "timestamp": "2026-07-24T06:43:06.152Z",
+    "outcome": "qualified",
+    "sentiment": 0.78,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10029",
+    "agent": "Sarah Jenkins",
+    "duration": 577,
+    "timestamp": "2026-07-24T00:24:39.557Z",
+    "outcome": "callback",
+    "sentiment": 0.63,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10268",
+    "agent": "Marcus Vance",
+    "duration": 85,
+    "timestamp": "2026-07-23T23:18:45.920Z",
+    "outcome": "callback",
+    "sentiment": 0.68,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10287",
+    "agent": "Michael Chang",
+    "duration": 228,
+    "timestamp": "2026-07-23T21:17:14.900Z",
+    "outcome": "qualified",
+    "sentiment": 0.45,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10178",
+    "agent": "Marcus Vance",
+    "duration": 666,
+    "timestamp": "2026-07-23T15:53:31.660Z",
+    "outcome": "rejected",
+    "sentiment": -0.79,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10229",
+    "agent": "Marcus Vance",
+    "duration": 795,
+    "timestamp": "2026-07-23T06:43:03.398Z",
+    "outcome": "callback",
+    "sentiment": -0.01,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10143",
+    "agent": "Priya Nair",
+    "duration": 19,
+    "timestamp": "2026-07-23T05:50:45.227Z",
+    "outcome": "no_answer",
+    "sentiment": -0.02,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10100",
+    "agent": "Elena Rostova",
+    "duration": 32,
+    "timestamp": "2026-07-22T20:43:39.039Z",
+    "outcome": "no_answer",
+    "sentiment": 0.11,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10061",
+    "agent": "Alex Rivera",
+    "duration": 158,
+    "timestamp": "2026-07-22T03:42:16.673Z",
+    "outcome": "callback",
+    "sentiment": -0.72,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10248",
+    "agent": "Sarah Jenkins",
+    "duration": 31,
+    "timestamp": "2026-07-22T02:23:38.571Z",
+    "outcome": "no_answer",
+    "sentiment": 0.16,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10073",
+    "agent": "Marcus Vance",
+    "duration": 738,
+    "timestamp": "2026-07-21T19:25:48.996Z",
+    "outcome": "callback",
+    "sentiment": -0.68,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10121",
+    "agent": "Priya Nair",
+    "duration": 17,
+    "timestamp": "2026-07-21T16:25:16.837Z",
+    "outcome": "no_answer",
+    "sentiment": -0.05,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10112",
+    "agent": "Elena Rostova",
+    "duration": 286,
+    "timestamp": "2026-07-21T10:31:39.918Z",
+    "outcome": "rejected",
+    "sentiment": -0.76,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10258",
+    "agent": "Sarah Jenkins",
+    "duration": 25,
+    "timestamp": "2026-07-20T21:05:31.486Z",
+    "outcome": "no_answer",
+    "sentiment": 0.1,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10220",
+    "agent": "Michael Chang",
+    "duration": 314,
+    "timestamp": "2026-07-20T18:14:14.637Z",
+    "outcome": "qualified",
+    "sentiment": 0.53,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10283",
+    "agent": "Priya Nair",
+    "duration": 33,
+    "timestamp": "2026-07-20T03:40:35.077Z",
+    "outcome": "no_answer",
+    "sentiment": 0.06,
+    "transcript": "Agent: Hello, this is Priya from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10090",
+    "agent": "Alex Rivera",
+    "duration": 43,
+    "timestamp": "2026-07-20T02:13:57.459Z",
+    "outcome": "no_answer",
+    "sentiment": 0.19,
+    "transcript": "Agent: Hello, this is Alex from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10300",
+    "agent": "Alex Rivera",
+    "duration": 775,
+    "timestamp": "2026-07-19T20:26:37.346Z",
+    "outcome": "qualified",
+    "sentiment": 0.94,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10130",
+    "agent": "Marcus Vance",
+    "duration": 36,
+    "timestamp": "2026-07-18T18:47:07.775Z",
+    "outcome": "no_answer",
+    "sentiment": 0.01,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10158",
+    "agent": "Alex Rivera",
+    "duration": 135,
+    "timestamp": "2026-07-18T17:28:45.775Z",
+    "outcome": "callback",
+    "sentiment": -0.6,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10017",
+    "agent": "Alex Rivera",
+    "duration": 34,
+    "timestamp": "2026-07-18T11:10:33.023Z",
+    "outcome": "no_answer",
+    "sentiment": 0.1,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10185",
+    "agent": "Priya Nair",
+    "duration": 31,
+    "timestamp": "2026-07-17T22:45:27.279Z",
+    "outcome": "no_answer",
+    "sentiment": -0.1,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10228",
+    "agent": "Olivia Taylor",
+    "duration": 742,
+    "timestamp": "2026-07-17T22:16:15.004Z",
+    "outcome": "qualified",
+    "sentiment": 0.39,
+    "transcript": "Agent: Hello, this is Olivia from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10203",
+    "agent": "Michael Chang",
+    "duration": 41,
+    "timestamp": "2026-07-17T13:18:16.028Z",
+    "outcome": "no_answer",
+    "sentiment": 0.14,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10128",
+    "agent": "Priya Nair",
+    "duration": 792,
+    "timestamp": "2026-07-16T15:46:20.862Z",
+    "outcome": "callback",
+    "sentiment": 0.49,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10177",
+    "agent": "Priya Nair",
+    "duration": 27,
+    "timestamp": "2026-07-16T08:08:35.846Z",
+    "outcome": "no_answer",
+    "sentiment": -0.1,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10080",
+    "agent": "David Chen",
+    "duration": 154,
+    "timestamp": "2026-07-16T06:56:18.866Z",
+    "outcome": "qualified",
+    "sentiment": 0.58,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10227",
+    "agent": "Olivia Taylor",
+    "duration": 21,
+    "timestamp": "2026-07-16T00:36:57.477Z",
+    "outcome": "no_answer",
+    "sentiment": 0.03,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10257",
+    "agent": "Alex Rivera",
+    "duration": 347,
+    "timestamp": "2026-07-16T00:04:04.300Z",
+    "outcome": "rejected",
+    "sentiment": -0.63,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10272",
+    "agent": "Michael Chang",
+    "duration": 273,
+    "timestamp": "2026-07-15T01:03:57.653Z",
+    "outcome": "qualified",
+    "sentiment": 0.97,
+    "transcript": "Agent: Hello, this is Michael from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10233",
+    "agent": "Olivia Taylor",
+    "duration": 43,
+    "timestamp": "2026-07-14T23:37:08.336Z",
+    "outcome": "callback",
+    "sentiment": 0.36,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10201",
+    "agent": "Olivia Taylor",
+    "duration": 612,
+    "timestamp": "2026-07-14T13:46:25.260Z",
+    "outcome": "callback",
+    "sentiment": 0.79,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10263",
+    "agent": "Marcus Vance",
+    "duration": 45,
+    "timestamp": "2026-07-14T12:51:21.165Z",
+    "outcome": "no_answer",
+    "sentiment": 0.15,
+    "transcript": "Agent: Hello, this is Marcus from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10119",
+    "agent": "Michael Chang",
+    "duration": 845,
+    "timestamp": "2026-07-14T07:20:34.302Z",
+    "outcome": "rejected",
+    "sentiment": -0.34,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10251",
+    "agent": "David Chen",
+    "duration": 258,
+    "timestamp": "2026-07-14T05:33:17.053Z",
+    "outcome": "rejected",
+    "sentiment": -0.61,
+    "transcript": "Agent: Hello, this is David from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10168",
+    "agent": "Michael Chang",
+    "duration": 558,
+    "timestamp": "2026-07-13T16:18:36.247Z",
+    "outcome": "rejected",
+    "sentiment": -0.34,
+    "transcript": "Agent: Hello, this is Michael from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10244",
+    "agent": "Elena Rostova",
+    "duration": 12,
+    "timestamp": "2026-07-13T13:35:49.226Z",
+    "outcome": "no_answer",
+    "sentiment": -0.04,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10275",
+    "agent": "Sarah Jenkins",
+    "duration": 343,
+    "timestamp": "2026-07-13T09:22:13.842Z",
+    "outcome": "callback",
+    "sentiment": -0.84,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10212",
+    "agent": "Marcus Vance",
+    "duration": 654,
+    "timestamp": "2026-07-13T04:59:31.151Z",
+    "outcome": "callback",
+    "sentiment": 0.4,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10235",
+    "agent": "Marcus Vance",
+    "duration": 206,
+    "timestamp": "2026-07-13T03:23:54.608Z",
+    "outcome": "rejected",
+    "sentiment": -0.51,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10156",
+    "agent": "David Chen",
+    "duration": 36,
+    "timestamp": "2026-07-12T23:06:00.097Z",
+    "outcome": "no_answer",
+    "sentiment": -0.08,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10239",
+    "agent": "David Chen",
+    "duration": 32,
+    "timestamp": "2026-07-12T16:34:13.330Z",
+    "outcome": "no_answer",
+    "sentiment": 0.18,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10223",
+    "agent": "David Chen",
+    "duration": 474,
+    "timestamp": "2026-07-12T11:53:56.565Z",
+    "outcome": "rejected",
+    "sentiment": -0.36,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10022",
+    "agent": "Olivia Taylor",
+    "duration": 661,
+    "timestamp": "2026-07-12T07:49:46.692Z",
+    "outcome": "rejected",
+    "sentiment": -0.77,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10254",
+    "agent": "Olivia Taylor",
+    "duration": 844,
+    "timestamp": "2026-07-12T01:58:38.690Z",
+    "outcome": "rejected",
+    "sentiment": -0.34,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10028",
+    "agent": "David Chen",
+    "duration": 729,
+    "timestamp": "2026-07-11T06:07:28.902Z",
+    "outcome": "qualified",
+    "sentiment": 0.42,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10089",
+    "agent": "Olivia Taylor",
+    "duration": 550,
+    "timestamp": "2026-07-10T16:28:42.122Z",
+    "outcome": "rejected",
+    "sentiment": -0.58,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10265",
+    "agent": "Michael Chang",
+    "duration": 702,
+    "timestamp": "2026-07-09T21:06:10.876Z",
+    "outcome": "callback",
+    "sentiment": 0.48,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10150",
+    "agent": "Elena Rostova",
+    "duration": 66,
+    "timestamp": "2026-07-09T18:16:37.466Z",
+    "outcome": "rejected",
+    "sentiment": -0.31,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10002",
+    "agent": "Priya Nair",
+    "duration": 703,
+    "timestamp": "2026-07-09T17:48:52.878Z",
+    "outcome": "qualified",
+    "sentiment": 0.45,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10084",
+    "agent": "David Chen",
+    "duration": 737,
+    "timestamp": "2026-07-09T17:37:27.569Z",
+    "outcome": "qualified",
+    "sentiment": 0.65,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10026",
+    "agent": "David Chen",
+    "duration": 509,
+    "timestamp": "2026-07-09T17:35:10.126Z",
+    "outcome": "qualified",
+    "sentiment": 0.89,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10271",
+    "agent": "Priya Nair",
+    "duration": 337,
+    "timestamp": "2026-07-09T11:58:05.159Z",
+    "outcome": "rejected",
+    "sentiment": -0.1,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10043",
+    "agent": "David Chen",
+    "duration": 772,
+    "timestamp": "2026-07-09T09:24:19.385Z",
+    "outcome": "callback",
+    "sentiment": 0.75,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10214",
+    "agent": "Alex Rivera",
+    "duration": 421,
+    "timestamp": "2026-07-09T04:14:09.812Z",
+    "outcome": "rejected",
+    "sentiment": -0.19,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10006",
+    "agent": "Olivia Taylor",
+    "duration": 612,
+    "timestamp": "2026-07-09T02:49:44.201Z",
+    "outcome": "qualified",
+    "sentiment": 0.58,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10062",
+    "agent": "David Chen",
+    "duration": 21,
+    "timestamp": "2026-07-08T20:46:42.790Z",
+    "outcome": "no_answer",
+    "sentiment": 0.12,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10250",
+    "agent": "David Chen",
+    "duration": 661,
+    "timestamp": "2026-07-08T15:11:30.427Z",
+    "outcome": "rejected",
+    "sentiment": -0.6,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10184",
+    "agent": "David Chen",
+    "duration": 806,
+    "timestamp": "2026-07-08T10:12:46.383Z",
+    "outcome": "qualified",
+    "sentiment": 0.7,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10208",
+    "agent": "Marcus Vance",
+    "duration": 915,
+    "timestamp": "2026-07-08T09:29:45.104Z",
+    "outcome": "qualified",
+    "sentiment": 0.4,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10060",
+    "agent": "Priya Nair",
+    "duration": 42,
+    "timestamp": "2026-07-08T08:03:27.013Z",
+    "outcome": "no_answer",
+    "sentiment": 0.2,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10054",
+    "agent": "Alex Rivera",
+    "duration": 379,
+    "timestamp": "2026-07-07T21:07:29.380Z",
+    "outcome": "callback",
+    "sentiment": -0.37,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10131",
+    "agent": "David Chen",
+    "duration": 939,
+    "timestamp": "2026-07-07T19:50:11.024Z",
+    "outcome": "qualified",
+    "sentiment": 0.54,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10102",
+    "agent": "Olivia Taylor",
+    "duration": 33,
+    "timestamp": "2026-07-07T15:08:05.670Z",
+    "outcome": "no_answer",
+    "sentiment": -0.01,
+    "transcript": "Agent: Hello, this is Olivia from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10153",
+    "agent": "Priya Nair",
+    "duration": 763,
+    "timestamp": "2026-07-07T11:41:08.879Z",
+    "outcome": "qualified",
+    "sentiment": 0.71,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10091",
+    "agent": "Elena Rostova",
+    "duration": 785,
+    "timestamp": "2026-07-07T11:02:06.212Z",
+    "outcome": "qualified",
+    "sentiment": 0.62,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10103",
+    "agent": "Elena Rostova",
+    "duration": 144,
+    "timestamp": "2026-07-07T05:56:59.298Z",
+    "outcome": "qualified",
+    "sentiment": 0.88,
+    "transcript": "Agent: Hello, this is Elena from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10093",
+    "agent": "Priya Nair",
+    "duration": 36,
+    "timestamp": "2026-07-07T02:19:25.579Z",
+    "outcome": "no_answer",
+    "sentiment": 0.16,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10231",
+    "agent": "Priya Nair",
+    "duration": 836,
+    "timestamp": "2026-07-06T13:33:58.312Z",
+    "outcome": "qualified",
+    "sentiment": 0.36,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10207",
+    "agent": "Alex Rivera",
+    "duration": 230,
+    "timestamp": "2026-07-06T11:47:41.784Z",
+    "outcome": "rejected",
+    "sentiment": -0.44,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10162",
+    "agent": "Sarah Jenkins",
+    "duration": 647,
+    "timestamp": "2026-07-06T01:31:59.015Z",
+    "outcome": "rejected",
+    "sentiment": -0.55,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10110",
+    "agent": "Elena Rostova",
+    "duration": 525,
+    "timestamp": "2026-07-06T00:37:09.719Z",
+    "outcome": "callback",
+    "sentiment": -0.58,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10299",
+    "agent": "Marcus Vance",
+    "duration": 856,
+    "timestamp": "2026-07-05T18:00:40.343Z",
+    "outcome": "rejected",
+    "sentiment": -0.32,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10289",
+    "agent": "Sarah Jenkins",
+    "duration": 757,
+    "timestamp": "2026-07-05T09:30:49.599Z",
+    "outcome": "rejected",
+    "sentiment": -0.45,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10173",
+    "agent": "Sarah Jenkins",
+    "duration": 21,
+    "timestamp": "2026-07-05T04:14:23.848Z",
+    "outcome": "no_answer",
+    "sentiment": 0.03,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10132",
+    "agent": "David Chen",
+    "duration": 201,
+    "timestamp": "2026-07-04T19:14:38.501Z",
+    "outcome": "rejected",
+    "sentiment": -0.33,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10237",
+    "agent": "David Chen",
+    "duration": 361,
+    "timestamp": "2026-07-04T01:42:22.015Z",
+    "outcome": "qualified",
+    "sentiment": 0.54,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10129",
+    "agent": "Priya Nair",
+    "duration": 946,
+    "timestamp": "2026-07-03T22:01:44.465Z",
+    "outcome": "qualified",
+    "sentiment": 0.51,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10198",
+    "agent": "Elena Rostova",
+    "duration": 661,
+    "timestamp": "2026-07-03T13:30:38.877Z",
+    "outcome": "rejected",
+    "sentiment": -0.83,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10269",
+    "agent": "Olivia Taylor",
+    "duration": 501,
+    "timestamp": "2026-07-03T02:42:07.578Z",
+    "outcome": "qualified",
+    "sentiment": 0.37,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10172",
+    "agent": "Sarah Jenkins",
+    "duration": 572,
+    "timestamp": "2026-07-02T22:31:07.933Z",
+    "outcome": "callback",
+    "sentiment": 0,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10137",
+    "agent": "Michael Chang",
+    "duration": 42,
+    "timestamp": "2026-07-02T22:24:42.344Z",
+    "outcome": "no_answer",
+    "sentiment": 0.14,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10048",
+    "agent": "Marcus Vance",
+    "duration": 38,
+    "timestamp": "2026-07-02T20:47:49.304Z",
+    "outcome": "no_answer",
+    "sentiment": -0.05,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10217",
+    "agent": "Sarah Jenkins",
+    "duration": 44,
+    "timestamp": "2026-07-02T14:24:48.752Z",
+    "outcome": "no_answer",
+    "sentiment": 0.2,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10040",
+    "agent": "Sarah Jenkins",
+    "duration": 659,
+    "timestamp": "2026-07-02T10:13:31.362Z",
+    "outcome": "qualified",
+    "sentiment": 0.46,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10079",
+    "agent": "Priya Nair",
+    "duration": 27,
+    "timestamp": "2026-07-01T21:13:16.201Z",
+    "outcome": "no_answer",
+    "sentiment": -0.09,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10280",
+    "agent": "Alex Rivera",
+    "duration": 589,
+    "timestamp": "2026-07-01T15:13:03.293Z",
+    "outcome": "qualified",
+    "sentiment": 0.87,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10147",
+    "agent": "Sarah Jenkins",
+    "duration": 86,
+    "timestamp": "2026-07-01T01:15:27.148Z",
+    "outcome": "qualified",
+    "sentiment": 0.55,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10059",
+    "agent": "Olivia Taylor",
+    "duration": 305,
+    "timestamp": "2026-06-30T15:40:54.633Z",
+    "outcome": "rejected",
+    "sentiment": -0.39,
+    "transcript": "Agent: Hello, this is Olivia from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10266",
+    "agent": "Elena Rostova",
+    "duration": 849,
+    "timestamp": "2026-06-30T14:16:04.438Z",
+    "outcome": "qualified",
+    "sentiment": 0.55,
+    "transcript": "Agent: Hello, this is Elena from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10255",
+    "agent": "Priya Nair",
+    "duration": 82,
+    "timestamp": "2026-06-30T11:32:00.980Z",
+    "outcome": "callback",
+    "sentiment": -0.64,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10174",
+    "agent": "Alex Rivera",
+    "duration": 712,
+    "timestamp": "2026-06-30T07:59:36.896Z",
+    "outcome": "callback",
+    "sentiment": -0.09,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10021",
+    "agent": "Olivia Taylor",
+    "duration": 183,
+    "timestamp": "2026-06-30T02:25:23.236Z",
+    "outcome": "qualified",
+    "sentiment": 0.36,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10290",
+    "agent": "Olivia Taylor",
+    "duration": 136,
+    "timestamp": "2026-06-29T16:17:45.072Z",
+    "outcome": "qualified",
+    "sentiment": 0.94,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10209",
+    "agent": "Michael Chang",
+    "duration": 39,
+    "timestamp": "2026-06-29T15:36:14.923Z",
+    "outcome": "no_answer",
+    "sentiment": -0.03,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10037",
+    "agent": "Marcus Vance",
+    "duration": 498,
+    "timestamp": "2026-06-29T05:24:00.819Z",
+    "outcome": "qualified",
+    "sentiment": 0.91,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10051",
+    "agent": "Marcus Vance",
+    "duration": 107,
+    "timestamp": "2026-06-28T14:18:02.233Z",
+    "outcome": "callback",
+    "sentiment": 0.69,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10145",
+    "agent": "Sarah Jenkins",
+    "duration": 206,
+    "timestamp": "2026-06-28T14:15:22.672Z",
+    "outcome": "callback",
+    "sentiment": -0.62,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10136",
+    "agent": "Priya Nair",
+    "duration": 544,
+    "timestamp": "2026-06-28T08:11:02.464Z",
+    "outcome": "callback",
+    "sentiment": -0.62,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10241",
+    "agent": "Michael Chang",
+    "duration": 245,
+    "timestamp": "2026-06-28T06:38:11.511Z",
+    "outcome": "rejected",
+    "sentiment": -0.88,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10123",
+    "agent": "Michael Chang",
+    "duration": 272,
+    "timestamp": "2026-06-28T06:32:48.831Z",
+    "outcome": "callback",
+    "sentiment": -0.15,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10107",
+    "agent": "Marcus Vance",
+    "duration": 20,
+    "timestamp": "2026-06-28T03:33:50.131Z",
+    "outcome": "no_answer",
+    "sentiment": 0.04,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10242",
+    "agent": "Elena Rostova",
+    "duration": 218,
+    "timestamp": "2026-06-28T01:57:48.421Z",
+    "outcome": "qualified",
+    "sentiment": 0.38,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10222",
+    "agent": "David Chen",
+    "duration": 227,
+    "timestamp": "2026-06-27T19:58:34.177Z",
+    "outcome": "callback",
+    "sentiment": 0.51,
+    "transcript": "Agent: Hello, this is David from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10216",
+    "agent": "Olivia Taylor",
+    "duration": 810,
+    "timestamp": "2026-06-27T12:56:20.828Z",
+    "outcome": "rejected",
+    "sentiment": -0.58,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10306",
+    "agent": "Olivia Taylor",
+    "duration": 33,
+    "timestamp": "2026-06-27T10:17:22.256Z",
+    "outcome": "no_answer",
+    "sentiment": -0.01,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10194",
+    "agent": "Olivia Taylor",
+    "duration": 52,
+    "timestamp": "2026-06-27T00:45:58.162Z",
+    "outcome": "rejected",
+    "sentiment": -0.66,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10310",
+    "agent": "Priya Nair",
+    "duration": 43,
+    "timestamp": "2026-06-26T19:16:40.161Z",
+    "outcome": "no_answer",
+    "sentiment": 0.1,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10279",
+    "agent": "Elena Rostova",
+    "duration": 309,
+    "timestamp": "2026-06-26T16:20:46.763Z",
+    "outcome": "callback",
+    "sentiment": -0.3,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10294",
+    "agent": "David Chen",
+    "duration": 15,
+    "timestamp": "2026-06-26T16:07:00.346Z",
+    "outcome": "no_answer",
+    "sentiment": -0.09,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10039",
+    "agent": "Olivia Taylor",
+    "duration": 39,
+    "timestamp": "2026-06-26T12:59:45.389Z",
+    "outcome": "no_answer",
+    "sentiment": 0.17,
+    "transcript": "Agent: Hello, this is Olivia from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10197",
+    "agent": "Priya Nair",
+    "duration": 28,
+    "timestamp": "2026-06-26T11:19:33.824Z",
+    "outcome": "no_answer",
+    "sentiment": -0.05,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10219",
+    "agent": "David Chen",
+    "duration": 253,
+    "timestamp": "2026-06-26T07:48:10.809Z",
+    "outcome": "qualified",
+    "sentiment": 0.41,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10161",
+    "agent": "Alex Rivera",
+    "duration": 386,
+    "timestamp": "2026-06-25T19:59:24.564Z",
+    "outcome": "callback",
+    "sentiment": 0.14,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10195",
+    "agent": "David Chen",
+    "duration": 23,
+    "timestamp": "2026-06-25T19:06:19.092Z",
+    "outcome": "no_answer",
+    "sentiment": 0.04,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10181",
+    "agent": "Michael Chang",
+    "duration": 19,
+    "timestamp": "2026-06-25T11:26:48.933Z",
+    "outcome": "no_answer",
+    "sentiment": 0.17,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10096",
+    "agent": "Michael Chang",
+    "duration": 135,
+    "timestamp": "2026-06-25T05:11:24.630Z",
+    "outcome": "qualified",
+    "sentiment": 0.56,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10155",
+    "agent": "Olivia Taylor",
+    "duration": 650,
+    "timestamp": "2026-06-25T00:05:50.366Z",
+    "outcome": "qualified",
+    "sentiment": 0.52,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10076",
+    "agent": "Marcus Vance",
+    "duration": 631,
+    "timestamp": "2026-06-24T12:47:54.748Z",
+    "outcome": "qualified",
+    "sentiment": 0.49,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10055",
+    "agent": "Elena Rostova",
+    "duration": 32,
+    "timestamp": "2026-06-24T04:58:04.604Z",
+    "outcome": "no_answer",
+    "sentiment": 0.15,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10074",
+    "agent": "Priya Nair",
+    "duration": 597,
+    "timestamp": "2026-06-24T03:23:44.976Z",
+    "outcome": "rejected",
+    "sentiment": -0.3,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10142",
+    "agent": "Priya Nair",
+    "duration": 213,
+    "timestamp": "2026-06-23T08:14:46.100Z",
+    "outcome": "rejected",
+    "sentiment": -0.83,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10210",
+    "agent": "David Chen",
+    "duration": 181,
+    "timestamp": "2026-06-23T00:45:05.260Z",
+    "outcome": "callback",
+    "sentiment": -0.66,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10087",
+    "agent": "Priya Nair",
+    "duration": 21,
+    "timestamp": "2026-06-22T22:38:49.025Z",
+    "outcome": "no_answer",
+    "sentiment": 0.01,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10046",
+    "agent": "Sarah Jenkins",
+    "duration": 142,
+    "timestamp": "2026-06-22T18:54:15.904Z",
+    "outcome": "callback",
+    "sentiment": -0.23,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10032",
+    "agent": "Elena Rostova",
+    "duration": 622,
+    "timestamp": "2026-06-22T17:55:13.121Z",
+    "outcome": "rejected",
+    "sentiment": -0.85,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10243",
+    "agent": "Olivia Taylor",
+    "duration": 28,
+    "timestamp": "2026-06-22T11:23:31.816Z",
+    "outcome": "no_answer",
+    "sentiment": 0.13,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10278",
+    "agent": "Michael Chang",
+    "duration": 213,
+    "timestamp": "2026-06-22T02:26:17.303Z",
+    "outcome": "callback",
+    "sentiment": 0,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10202",
+    "agent": "Sarah Jenkins",
+    "duration": 40,
+    "timestamp": "2026-06-22T00:11:59.812Z",
+    "outcome": "no_answer",
+    "sentiment": -0.06,
+    "transcript": "Agent: Hello, this is Sarah from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10167",
+    "agent": "Marcus Vance",
+    "duration": 33,
+    "timestamp": "2026-06-21T23:31:29.418Z",
+    "outcome": "no_answer",
+    "sentiment": -0.06,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10120",
+    "agent": "Michael Chang",
+    "duration": 24,
+    "timestamp": "2026-06-21T21:48:20.251Z",
+    "outcome": "no_answer",
+    "sentiment": -0.09,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10238",
+    "agent": "Alex Rivera",
+    "duration": 622,
+    "timestamp": "2026-06-21T19:08:12.080Z",
+    "outcome": "callback",
+    "sentiment": -0.55,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10304",
+    "agent": "Marcus Vance",
+    "duration": 418,
+    "timestamp": "2026-06-21T17:42:01.904Z",
+    "outcome": "qualified",
+    "sentiment": 0.87,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10144",
+    "agent": "Elena Rostova",
+    "duration": 63,
+    "timestamp": "2026-06-21T15:48:36.308Z",
+    "outcome": "rejected",
+    "sentiment": -0.72,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10264",
+    "agent": "Priya Nair",
+    "duration": 130,
+    "timestamp": "2026-06-21T10:35:22.837Z",
+    "outcome": "rejected",
+    "sentiment": -0.82,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10292",
+    "agent": "Priya Nair",
+    "duration": 93,
+    "timestamp": "2026-06-21T05:40:28.908Z",
+    "outcome": "qualified",
+    "sentiment": 0.8,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10232",
+    "agent": "Sarah Jenkins",
+    "duration": 171,
+    "timestamp": "2026-06-21T05:21:44.948Z",
+    "outcome": "callback",
+    "sentiment": 0.14,
+    "transcript": "Agent: Hello, this is Sarah from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10044",
+    "agent": "Sarah Jenkins",
+    "duration": 135,
+    "timestamp": "2026-06-21T01:26:03.497Z",
+    "outcome": "callback",
+    "sentiment": -0.14,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10113",
+    "agent": "Michael Chang",
+    "duration": 846,
+    "timestamp": "2026-06-20T12:09:11.310Z",
+    "outcome": "rejected",
+    "sentiment": -0.3,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10106",
+    "agent": "Michael Chang",
+    "duration": 21,
+    "timestamp": "2026-06-20T05:23:29.244Z",
+    "outcome": "no_answer",
+    "sentiment": -0.01,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10183",
+    "agent": "Elena Rostova",
+    "duration": 247,
+    "timestamp": "2026-06-20T05:22:23.874Z",
+    "outcome": "qualified",
+    "sentiment": 0.56,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10221",
+    "agent": "David Chen",
+    "duration": 874,
+    "timestamp": "2026-06-20T03:15:53.489Z",
+    "outcome": "rejected",
+    "sentiment": -0.33,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10012",
+    "agent": "Elena Rostova",
+    "duration": 25,
+    "timestamp": "2026-06-19T11:02:28.517Z",
+    "outcome": "no_answer",
+    "sentiment": 0.12,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10095",
+    "agent": "Elena Rostova",
+    "duration": 782,
+    "timestamp": "2026-06-19T10:31:14.000Z",
+    "outcome": "callback",
+    "sentiment": 0.87,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10035",
+    "agent": "Marcus Vance",
+    "duration": 21,
+    "timestamp": "2026-06-19T04:42:55.041Z",
+    "outcome": "no_answer",
+    "sentiment": 0,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10036",
+    "agent": "Marcus Vance",
+    "duration": 517,
+    "timestamp": "2026-06-19T04:26:05.577Z",
+    "outcome": "rejected",
+    "sentiment": -0.49,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10240",
+    "agent": "Alex Rivera",
+    "duration": 38,
+    "timestamp": "2026-06-18T13:45:31.472Z",
+    "outcome": "no_answer",
+    "sentiment": -0.04,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10301",
+    "agent": "Marcus Vance",
+    "duration": 43,
+    "timestamp": "2026-06-18T13:10:08.085Z",
+    "outcome": "no_answer",
+    "sentiment": 0.03,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10116",
+    "agent": "Elena Rostova",
+    "duration": 521,
+    "timestamp": "2026-06-18T11:56:24.390Z",
+    "outcome": "callback",
+    "sentiment": 0.69,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10293",
+    "agent": "Alex Rivera",
+    "duration": 44,
+    "timestamp": "2026-06-18T05:46:34.448Z",
+    "outcome": "no_answer",
+    "sentiment": 0.19,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10138",
+    "agent": "Priya Nair",
+    "duration": 605,
+    "timestamp": "2026-06-17T01:44:39.425Z",
+    "outcome": "callback",
+    "sentiment": 0.1,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10245",
+    "agent": "Olivia Taylor",
+    "duration": 935,
+    "timestamp": "2026-06-17T01:15:32.706Z",
+    "outcome": "rejected",
+    "sentiment": -0.72,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10031",
+    "agent": "Elena Rostova",
+    "duration": 43,
+    "timestamp": "2026-06-16T23:08:53.738Z",
+    "outcome": "no_answer",
+    "sentiment": 0.02,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10011",
+    "agent": "Priya Nair",
+    "duration": 303,
+    "timestamp": "2026-06-16T18:16:50.749Z",
+    "outcome": "qualified",
+    "sentiment": 0.76,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10097",
+    "agent": "Priya Nair",
+    "duration": 524,
+    "timestamp": "2026-06-16T15:58:51.666Z",
+    "outcome": "callback",
+    "sentiment": -0.54,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10109",
+    "agent": "Olivia Taylor",
+    "duration": 213,
+    "timestamp": "2026-06-16T15:36:46.674Z",
+    "outcome": "rejected",
+    "sentiment": -0.41,
+    "transcript": "Agent: Hello, this is Olivia from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10025",
+    "agent": "Alex Rivera",
+    "duration": 737,
+    "timestamp": "2026-06-16T08:19:18.044Z",
+    "outcome": "qualified",
+    "sentiment": 0.57,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10072",
+    "agent": "Sarah Jenkins",
+    "duration": 509,
+    "timestamp": "2026-06-16T08:03:38.401Z",
+    "outcome": "qualified",
+    "sentiment": 0.41,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10010",
+    "agent": "Priya Nair",
+    "duration": 619,
+    "timestamp": "2026-06-16T07:28:24.885Z",
+    "outcome": "rejected",
+    "sentiment": -0.74,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10253",
+    "agent": "Michael Chang",
+    "duration": 847,
+    "timestamp": "2026-06-16T02:37:41.973Z",
+    "outcome": "qualified",
+    "sentiment": 0.76,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10285",
+    "agent": "Priya Nair",
+    "duration": 351,
+    "timestamp": "2026-06-15T22:40:10.773Z",
+    "outcome": "qualified",
+    "sentiment": 0.84,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10016",
+    "agent": "Elena Rostova",
+    "duration": 21,
+    "timestamp": "2026-06-15T09:21:49.334Z",
+    "outcome": "no_answer",
+    "sentiment": 0.11,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10086",
+    "agent": "Marcus Vance",
+    "duration": 737,
+    "timestamp": "2026-06-15T07:25:55.655Z",
+    "outcome": "rejected",
+    "sentiment": -0.62,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10024",
+    "agent": "Olivia Taylor",
+    "duration": 509,
+    "timestamp": "2026-06-15T06:27:00.341Z",
+    "outcome": "callback",
+    "sentiment": 0.28,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10058",
+    "agent": "Olivia Taylor",
+    "duration": 891,
+    "timestamp": "2026-06-14T21:49:49.035Z",
+    "outcome": "qualified",
+    "sentiment": 0.43,
+    "transcript": "Agent: Hello, this is Olivia from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10225",
+    "agent": "Alex Rivera",
+    "duration": 696,
+    "timestamp": "2026-06-14T19:14:18.017Z",
+    "outcome": "qualified",
+    "sentiment": 0.54,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10200",
+    "agent": "Alex Rivera",
+    "duration": 367,
+    "timestamp": "2026-06-14T15:58:49.975Z",
+    "outcome": "callback",
+    "sentiment": -0.5,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10218",
+    "agent": "Priya Nair",
+    "duration": 660,
+    "timestamp": "2026-06-14T14:55:36.467Z",
+    "outcome": "callback",
+    "sentiment": 0.16,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10196",
+    "agent": "David Chen",
+    "duration": 56,
+    "timestamp": "2026-06-14T11:25:38.373Z",
+    "outcome": "qualified",
+    "sentiment": 0.53,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10053",
+    "agent": "David Chen",
+    "duration": 13,
+    "timestamp": "2026-06-14T08:36:58.211Z",
+    "outcome": "no_answer",
+    "sentiment": 0.16,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10135",
+    "agent": "Olivia Taylor",
+    "duration": 552,
+    "timestamp": "2026-06-13T21:30:03.624Z",
+    "outcome": "qualified",
+    "sentiment": 0.46,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10267",
+    "agent": "Elena Rostova",
+    "duration": 274,
+    "timestamp": "2026-06-13T16:50:44.385Z",
+    "outcome": "callback",
+    "sentiment": 0.69,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10004",
+    "agent": "Elena Rostova",
+    "duration": 889,
+    "timestamp": "2026-06-13T14:51:40.668Z",
+    "outcome": "qualified",
+    "sentiment": 0.43,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10166",
+    "agent": "Olivia Taylor",
+    "duration": 30,
+    "timestamp": "2026-06-13T13:40:17.809Z",
+    "outcome": "no_answer",
+    "sentiment": -0.07,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10247",
+    "agent": "Michael Chang",
+    "duration": 42,
+    "timestamp": "2026-06-13T12:14:47.563Z",
+    "outcome": "no_answer",
+    "sentiment": 0,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10157",
+    "agent": "Marcus Vance",
+    "duration": 927,
+    "timestamp": "2026-06-13T05:52:26.755Z",
+    "outcome": "qualified",
+    "sentiment": 0.47,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10295",
+    "agent": "Elena Rostova",
+    "duration": 12,
+    "timestamp": "2026-06-13T01:19:17.805Z",
+    "outcome": "no_answer",
+    "sentiment": 0.11,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10176",
+    "agent": "Olivia Taylor",
+    "duration": 43,
+    "timestamp": "2026-06-13T00:29:18.541Z",
+    "outcome": "no_answer",
+    "sentiment": 0.16,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10082",
+    "agent": "Priya Nair",
+    "duration": 716,
+    "timestamp": "2026-06-12T22:46:58.989Z",
+    "outcome": "rejected",
+    "sentiment": -0.8,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10118",
+    "agent": "Priya Nair",
+    "duration": 38,
+    "timestamp": "2026-06-12T20:13:59.927Z",
+    "outcome": "no_answer",
+    "sentiment": 0.06,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10215",
+    "agent": "Alex Rivera",
+    "duration": 779,
+    "timestamp": "2026-06-12T14:41:12.847Z",
+    "outcome": "qualified",
+    "sentiment": 0.66,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10199",
+    "agent": "Olivia Taylor",
+    "duration": 327,
+    "timestamp": "2026-06-12T10:57:54.482Z",
+    "outcome": "rejected",
+    "sentiment": -0.51,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10003",
+    "agent": "Alex Rivera",
+    "duration": 30,
+    "timestamp": "2026-06-12T10:39:26.339Z",
+    "outcome": "no_answer",
+    "sentiment": 0.12,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10007",
+    "agent": "David Chen",
+    "duration": 45,
+    "timestamp": "2026-06-12T10:36:28.819Z",
+    "outcome": "no_answer",
+    "sentiment": 0.08,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10297",
+    "agent": "Alex Rivera",
+    "duration": 835,
+    "timestamp": "2026-06-11T23:06:37.688Z",
+    "outcome": "rejected",
+    "sentiment": -0.23,
+    "transcript": "Agent: Hello, this is Alex from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10049",
+    "agent": "Alex Rivera",
+    "duration": 47,
+    "timestamp": "2026-06-11T22:39:35.936Z",
+    "outcome": "callback",
+    "sentiment": 0.16,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10122",
+    "agent": "David Chen",
+    "duration": 184,
+    "timestamp": "2026-06-11T14:42:47.892Z",
+    "outcome": "callback",
+    "sentiment": 0.78,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10206",
+    "agent": "Elena Rostova",
+    "duration": 20,
+    "timestamp": "2026-06-11T06:52:42.170Z",
+    "outcome": "no_answer",
+    "sentiment": -0.04,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10068",
+    "agent": "Michael Chang",
+    "duration": 737,
+    "timestamp": "2026-06-11T03:41:34.958Z",
+    "outcome": "rejected",
+    "sentiment": -0.11,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10134",
+    "agent": "Marcus Vance",
+    "duration": 693,
+    "timestamp": "2026-06-11T03:19:44.849Z",
+    "outcome": "rejected",
+    "sentiment": -0.32,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10308",
+    "agent": "Sarah Jenkins",
+    "duration": 22,
+    "timestamp": "2026-06-11T01:24:02.179Z",
+    "outcome": "no_answer",
+    "sentiment": 0.05,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10175",
+    "agent": "Olivia Taylor",
+    "duration": 227,
+    "timestamp": "2026-06-11T00:32:39.023Z",
+    "outcome": "qualified",
+    "sentiment": 0.82,
+    "transcript": "Agent: Hello, this is Olivia from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10205",
+    "agent": "Priya Nair",
+    "duration": 854,
+    "timestamp": "2026-06-10T10:52:31.057Z",
+    "outcome": "qualified",
+    "sentiment": 0.37,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10249",
+    "agent": "Priya Nair",
+    "duration": 297,
+    "timestamp": "2026-06-10T09:16:19.526Z",
+    "outcome": "rejected",
+    "sentiment": -0.31,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10171",
+    "agent": "Alex Rivera",
+    "duration": 420,
+    "timestamp": "2026-06-09T06:57:47.311Z",
+    "outcome": "qualified",
+    "sentiment": 0.5,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10057",
+    "agent": "Sarah Jenkins",
+    "duration": 503,
+    "timestamp": "2026-06-09T03:10:31.842Z",
+    "outcome": "rejected",
+    "sentiment": -0.2,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10259",
+    "agent": "David Chen",
+    "duration": 444,
+    "timestamp": "2026-06-08T21:31:37.618Z",
+    "outcome": "callback",
+    "sentiment": 0.63,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10189",
+    "agent": "Michael Chang",
+    "duration": 403,
+    "timestamp": "2026-06-08T14:57:29.908Z",
+    "outcome": "rejected",
+    "sentiment": -0.7,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10188",
+    "agent": "Elena Rostova",
+    "duration": 247,
+    "timestamp": "2026-06-08T07:27:16.420Z",
+    "outcome": "qualified",
+    "sentiment": 0.36,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10307",
+    "agent": "Michael Chang",
+    "duration": 368,
+    "timestamp": "2026-06-08T07:12:43.467Z",
+    "outcome": "callback",
+    "sentiment": 0.22,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10160",
+    "agent": "Olivia Taylor",
+    "duration": 371,
+    "timestamp": "2026-06-08T00:35:32.095Z",
+    "outcome": "callback",
+    "sentiment": 0.07,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10246",
+    "agent": "Michael Chang",
+    "duration": 292,
+    "timestamp": "2026-06-07T21:59:17.574Z",
+    "outcome": "rejected",
+    "sentiment": -0.57,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10270",
+    "agent": "Elena Rostova",
+    "duration": 299,
+    "timestamp": "2026-06-07T17:46:41.415Z",
+    "outcome": "rejected",
+    "sentiment": -0.73,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10260",
+    "agent": "Elena Rostova",
+    "duration": 153,
+    "timestamp": "2026-06-07T12:58:11.539Z",
+    "outcome": "qualified",
+    "sentiment": 0.38,
+    "transcript": "Agent: Good afternoon! I'm reaching out about the demo request you submitted on our website. Customer: Thanks for calling. We're evaluating three vendors for our CRM migration. Agent: Great, what are your top priority features? Customer: Seamless integration with Slack and custom reporting dashboards. Agent: We support both out of the box! I can walk you through a tailored demo today."
+  },
+  {
+    "id": "c_10045",
+    "agent": "Sarah Jenkins",
+    "duration": 36,
+    "timestamp": "2026-06-07T10:37:13.481Z",
+    "outcome": "no_answer",
+    "sentiment": 0.05,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10077",
+    "agent": "Elena Rostova",
+    "duration": 724,
+    "timestamp": "2026-06-07T02:30:59.749Z",
+    "outcome": "callback",
+    "sentiment": 0.64,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10274",
+    "agent": "Olivia Taylor",
+    "duration": 151,
+    "timestamp": "2026-06-06T12:56:13.570Z",
+    "outcome": "qualified",
+    "sentiment": 0.75,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10169",
+    "agent": "Michael Chang",
+    "duration": 850,
+    "timestamp": "2026-06-06T05:27:11.497Z",
+    "outcome": "qualified",
+    "sentiment": 0.33,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10127",
+    "agent": "Michael Chang",
+    "duration": 22,
+    "timestamp": "2026-06-06T04:46:43.200Z",
+    "outcome": "no_answer",
+    "sentiment": 0.17,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10117",
+    "agent": "Elena Rostova",
+    "duration": 273,
+    "timestamp": "2026-06-05T22:24:47.170Z",
+    "outcome": "rejected",
+    "sentiment": -0.5,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10165",
+    "agent": "Priya Nair",
+    "duration": 26,
+    "timestamp": "2026-06-05T17:14:01.916Z",
+    "outcome": "no_answer",
+    "sentiment": -0.04,
+    "transcript": "Agent: Hello? Is this John? Customer: I'm currently driving, can you call me back in an hour? Agent: Certainly! I will schedule a callback for 3 PM today. Have a safe drive!"
+  },
+  {
+    "id": "c_10099",
+    "agent": "Michael Chang",
+    "duration": 495,
+    "timestamp": "2026-06-04T23:05:56.167Z",
+    "outcome": "rejected",
+    "sentiment": -0.56,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10033",
+    "agent": "David Chen",
+    "duration": 696,
+    "timestamp": "2026-06-04T07:21:15.242Z",
+    "outcome": "rejected",
+    "sentiment": -0.53,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10042",
+    "agent": "Michael Chang",
+    "duration": 811,
+    "timestamp": "2026-06-04T05:40:54.938Z",
+    "outcome": "qualified",
+    "sentiment": 0.62,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10114",
+    "agent": "Alex Rivera",
+    "duration": 123,
+    "timestamp": "2026-06-04T03:56:49.021Z",
+    "outcome": "qualified",
+    "sentiment": 0.32,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10034",
+    "agent": "Priya Nair",
+    "duration": 609,
+    "timestamp": "2026-06-03T18:57:10.496Z",
+    "outcome": "callback",
+    "sentiment": -0.33,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10276",
+    "agent": "Michael Chang",
+    "duration": 927,
+    "timestamp": "2026-06-03T13:52:20.637Z",
+    "outcome": "callback",
+    "sentiment": 0.57,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  },
+  {
+    "id": "c_10013",
+    "agent": "Olivia Taylor",
+    "duration": 22,
+    "timestamp": "2026-06-02T19:44:21.950Z",
+    "outcome": "no_answer",
+    "sentiment": 0.12,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10234",
+    "agent": "Michael Chang",
+    "duration": 23,
+    "timestamp": "2026-06-02T17:17:45.961Z",
+    "outcome": "no_answer",
+    "sentiment": 0.1,
+    "transcript": "Agent: Hi, calling to see how your team is finding the 14-day trial of our analytics suite. Customer: Honestly, we haven't had time to set up the data connectors yet. Agent: No problem at all! I can pair with your lead engineer for 15 minutes to configure them together. Customer: That would be super helpful. How about Thursday at 2 PM?"
+  },
+  {
+    "id": "c_10094",
+    "agent": "David Chen",
+    "duration": 21,
+    "timestamp": "2026-06-02T17:01:58.684Z",
+    "outcome": "no_answer",
+    "sentiment": 0.14,
+    "transcript": "Agent: Hello, this is David from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10226",
+    "agent": "Olivia Taylor",
+    "duration": 25,
+    "timestamp": "2026-06-02T12:50:08.780Z",
+    "outcome": "no_answer",
+    "sentiment": 0.07,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10067",
+    "agent": "Marcus Vance",
+    "duration": 476,
+    "timestamp": "2026-06-02T12:22:23.123Z",
+    "outcome": "callback",
+    "sentiment": -0.55,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10230",
+    "agent": "Michael Chang",
+    "duration": 683,
+    "timestamp": "2026-06-02T09:57:58.354Z",
+    "outcome": "qualified",
+    "sentiment": 0.58,
+    "transcript": "Agent: Hello, this is Michael from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10152",
+    "agent": "Sarah Jenkins",
+    "duration": 27,
+    "timestamp": "2026-06-02T07:55:53.123Z",
+    "outcome": "no_answer",
+    "sentiment": -0.05,
+    "transcript": "Agent: Good day! I wanted to touch base regarding the contract proposal sent last week. Customer: Thanks for reaching out. Our legal team is currently reviewing clause 4 regarding data privacy. Agent: Understood. Our compliance team is happy to answer any questions they might have. Customer: I'll ping you once legal finishes their review."
+  },
+  {
+    "id": "c_10008",
+    "agent": "Sarah Jenkins",
+    "duration": 144,
+    "timestamp": "2026-06-02T06:18:32.952Z",
+    "outcome": "callback",
+    "sentiment": 0.55,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10052",
+    "agent": "Sarah Jenkins",
+    "duration": 29,
+    "timestamp": "2026-06-02T04:43:55.827Z",
+    "outcome": "no_answer",
+    "sentiment": -0.06,
+    "transcript": "Agent: Hello! Checking in regarding the ticket you logged about user permissions. Customer: Hi, yes, half our team lost admin access after the role sync. Agent: I see the root cause in the LDAP configuration. I have restored standard permissions. Could you refresh your dashboard to verify? Customer: Perfect, everything is working again. Thanks!"
+  },
+  {
+    "id": "c_10193",
+    "agent": "Sarah Jenkins",
+    "duration": 887,
+    "timestamp": "2026-06-02T02:23:02.425Z",
+    "outcome": "qualified",
+    "sentiment": 0.61,
+    "transcript": "Agent: Thank you for calling support. How can I assist you today? Customer: We are experiencing latency issues on our primary dashboard since the update. Agent: I understand your concern. Let me inspect your server cluster status right now. Customer: Is there any scheduled maintenance today? Agent: No maintenance, but we pushed a patch. Let me walk you through clearing the cache."
+  },
+  {
+    "id": "c_10190",
+    "agent": "Elena Rostova",
+    "duration": 841,
+    "timestamp": "2026-06-01T20:31:57.412Z",
+    "outcome": "rejected",
+    "sentiment": -0.31,
+    "transcript": "Agent: Hello, this is Elena from CloudSync. Customer: Hi Priya, I was actually about to email you. We ran into an issue with API rate limits yesterday. Agent: I apologize for the friction! Our tier 3 support resolved that bottleneck this morning. I'd love to review your setup to prevent future occurrences. Customer: Appreciate the quick turnaround. Send over a meeting invite."
+  },
+  {
+    "id": "c_10111",
+    "agent": "David Chen",
+    "duration": 474,
+    "timestamp": "2026-06-01T18:49:00.468Z",
+    "outcome": "qualified",
+    "sentiment": 0.56,
+    "transcript": "Agent: Good morning, am I speaking with the IT Director? Customer: Yes, speaking. Agent: I'm calling regarding your current subscription tier for our cloud platform. We noticed your team is approaching the monthly throughput limit. Customer: Ah yes, we've been scaling up operations recently. What are the options? Agent: We have an enterprise tier with unlimited throughput, dedicated support, and SLA guarantees. Would you be open to a 15-minute demo next Tuesday? Customer: That sounds very relevant. Let me check my calendar."
+  },
+  {
+    "id": "c_10126",
+    "agent": "Elena Rostova",
+    "duration": 520,
+    "timestamp": "2026-06-01T17:32:38.650Z",
+    "outcome": "callback",
+    "sentiment": -0.13,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10023",
+    "agent": "Priya Nair",
+    "duration": 935,
+    "timestamp": "2026-06-01T04:12:19.850Z",
+    "outcome": "qualified",
+    "sentiment": 0.42,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10282",
+    "agent": "David Chen",
+    "duration": 389,
+    "timestamp": "2026-06-01T02:46:47.467Z",
+    "outcome": "rejected",
+    "sentiment": -0.71,
+    "transcript": "Agent: Hi, reaching out from Adstia Agency regarding your campaign schedule. [Voicemail message]: Please leave your name and number after the tone..."
+  },
+  {
+    "id": "c_10139",
+    "agent": "Olivia Taylor",
+    "duration": 753,
+    "timestamp": "2026-06-01T01:55:01.665Z",
+    "outcome": "qualified",
+    "sentiment": 0.81,
+    "transcript": "Agent: Hi there! Following up on your pricing inquiry for our automated workflow module. Customer: Right, we reviewed the brochure, but the custom seat pricing wasn't clear. Agent: Absolutely. For teams over 50 users, we provide volume discounting starting at 20%. Customer: That fits within our budget cycle. Can you email a formal quote? Agent: Sending it right away to your registered inbox."
+  }
+]
